@@ -1,11 +1,30 @@
 {
-  "updated_at": "2026-12-22 22:49",
+  "updated_at": "2026-12-24 22:21",
   "max_price_wan": 1500,
   "max_age_years": 30.0,
   "priority_district": "內湖區",
   "is_demo": false,
-  "count": 13,
+  "count": 17,
   "items": [
+    {
+      "id": "sy-7626CM",
+      "title": "低總價一層一戶大空間美寓",
+      "price_wan": 1298,
+      "age_years": 30.0,
+      "area_ping": 27.8,
+      "layout": "3房2廳2衛",
+      "floor": "",
+      "district": "內湖區",
+      "mrt_station": "內湖",
+      "mrt_line": "BR",
+      "mrt_distance_m": null,
+      "images": [
+        "https://res.sinyi.com.tw/buy/7626CM/smallimg/A.JPG"
+      ],
+      "source": "信義房屋",
+      "posted_at": "2026-12-24 22:20",
+      "url": "https://www.sinyi.com.tw/buy/house/7626CM?breadcrumb=list"
+    },
     {
       "id": "591-21210599",
       "title": "符合條件的可估價社區",
@@ -22,27 +41,8 @@
         "https://img1.591.com.tw/house/2026/12/06/179655190098938405.jpg!400x300.jpg"
       ],
       "source": "591 售屋網",
-      "posted_at": "2026-12-22 22:49",
+      "posted_at": "2026-12-24 22:20",
       "url": "https://sale.591.com.tw/home/house/detail/2/21210599.html?itm_source=sale&amp;itm_medium=list&amp;itm_campaign=filter_results"
-    },
-    {
-      "id": "591-21379891",
-      "title": "I-COME⭐小資首選｜視野佳｜低總價｜挑高３米６｜我是承辦",
-      "price_wan": 1248,
-      "age_years": 18.0,
-      "area_ping": 0.0,
-      "layout": "",
-      "floor": "",
-      "district": "內湖區",
-      "mrt_station": "內湖",
-      "mrt_line": "BR",
-      "mrt_distance_m": null,
-      "images": [
-        "https://img1.591.com.tw/house/2026/10/20/179250000960939509.jpg!400x300.jpg"
-      ],
-      "source": "591 售屋網",
-      "posted_at": "2026-12-22 22:49",
-      "url": "https://sale.591.com.tw/home/house/detail/2/21379891.html?itm_source=sale&amp;itm_medium=list&amp;itm_campaign=filter_results"
     },
     {
       "id": "591-21437614",
@@ -57,10 +57,10 @@
       "mrt_line": "BR",
       "mrt_distance_m": null,
       "images": [
-        "https://img1.591.com.tw/house/2026/12/04/179636515321929600.jpg!400x300.jpg"
+        "https://img2.591.com.tw/house/2026/12/16/179740505261430506.jpg!400x300.jpg"
       ],
       "source": "591 售屋網",
-      "posted_at": "2026-12-22 22:49",
+      "posted_at": "2026-12-24 22:20",
       "url": "https://sale.591.com.tw/home/house/detail/2/21437614.html?itm_source=sale&amp;itm_medium=list&amp;itm_campaign=filter_results"
     },
     {
@@ -79,7 +79,7 @@
         "https://img2.591.com.tw/house/2026/12/04/179636326285448106.jpg!400x300.jpg"
       ],
       "source": "591 售屋網",
-      "posted_at": "2026-12-22 22:49",
+      "posted_at": "2026-12-24 22:20",
       "url": "https://sale.591.com.tw/home/house/detail/2/21438385.html?itm_source=sale&amp;itm_medium=list&amp;itm_campaign=filter_results"
     },
     {
@@ -95,30 +95,49 @@
       "mrt_line": "BR",
       "mrt_distance_m": null,
       "images": [
-        "https://img2.591.com.tw/house/2026/04/21/177678477818005500.jpg!400x300.jpg"
+        "https://img1.591.com.tw/house/2026/12/06/179653920567144306.jpg!400x300.jpg"
       ],
       "source": "591 售屋網",
-      "posted_at": "2026-12-22 22:49",
+      "posted_at": "2026-12-24 22:20",
       "url": "https://sale.591.com.tw/home/house/detail/2/21223179.html?itm_source=sale&amp;itm_medium=list&amp;itm_campaign=filter_results"
     },
     {
-      "id": "591-21362052",
-      "title": "✨寬悅團隊✨文德好境🔸小資山景宅🔸低總價套房",
-      "price_wan": 600,
-      "age_years": 7.0,
+      "id": "591-21379891",
+      "title": "I-COME⭐小資首選｜視野佳｜低總價｜挑高３米６｜我是承辦",
+      "price_wan": 1248,
+      "age_years": 18.0,
       "area_ping": 0.0,
       "layout": "",
       "floor": "",
       "district": "內湖區",
-      "mrt_station": "文德",
+      "mrt_station": "內湖",
       "mrt_line": "BR",
       "mrt_distance_m": null,
       "images": [
-        "https://img1.591.com.tw/house/2026/10/20/179250000960939509.jpg!400x300.jpg"
+        "https://img1.591.com.tw/house/2026/11/26/179568492939768906.jpg!400x300.jpg"
       ],
       "source": "591 售屋網",
-      "posted_at": "2026-12-22 22:49",
-      "url": "https://sale.591.com.tw/home/house/detail/2/21362052.html?itm_source=sale&amp;itm_medium=list&amp;itm_campaign=filter_results"
+      "posted_at": "2026-12-24 22:20",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21379891.html?itm_source=sale&amp;itm_medium=list&amp;itm_campaign=filter_results"
+    },
+    {
+      "id": "591-21335341",
+      "title": "鄰近緯創台塑【I-COME大樓】挑高3米6視野佳(非住宅)",
+      "price_wan": 1248,
+      "age_years": 18.0,
+      "area_ping": 0.0,
+      "layout": "",
+      "floor": "",
+      "district": "內湖區",
+      "mrt_station": "內湖",
+      "mrt_line": "BR",
+      "mrt_distance_m": null,
+      "images": [
+        "https://img1.591.com.tw/house/2026/09/08/178885310072543900.png!400x300.png"
+      ],
+      "source": "591 售屋網",
+      "posted_at": "2026-12-24 22:20",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21335341.html?itm_source=sale&amp;itm_medium=list&amp;itm_campaign=filter_results"
     },
     {
       "id": "sy-5417PU",
@@ -136,27 +155,27 @@
         "https://res.sinyi.com.tw/buy/5417PU/smallimg/A.JPG"
       ],
       "source": "信義房屋",
-      "posted_at": "2026-12-22 22:49",
+      "posted_at": "2026-12-24 22:20",
       "url": "https://www.sinyi.com.tw/buy/house/5417PU?breadcrumb=list"
     },
     {
-      "id": "sy-0854RQ",
-      "title": "觀星台北電梯兩房",
-      "price_wan": 1360,
-      "age_years": 16.7,
-      "area_ping": 22.9,
-      "layout": "2房2廳1衛",
+      "id": "591-20951104",
+      "title": "16分鐘前更新 近一週113次曝光 🔥到站及到家｜芝山站雙子星高樓三房｜全天管理 士林區 3房2廳2衛 35.83坪 3",
+      "price_wan": 1112,
+      "age_years": null,
+      "area_ping": 0.0,
+      "layout": "",
       "floor": "",
-      "district": "文山區",
-      "mrt_station": "木柵",
-      "mrt_line": "BR",
+      "district": "士林區",
+      "mrt_station": "芝山",
+      "mrt_line": "R",
       "mrt_distance_m": null,
       "images": [
-        "https://res.sinyi.com.tw/buy/0854RQ/smallimg/A.JPG"
+        "https://img1.591.com.tw/house/2026/09/22/179007154556614303.jpg!400x300.jpg"
       ],
-      "source": "信義房屋",
-      "posted_at": "2026-12-22 22:49",
-      "url": "https://www.sinyi.com.tw/buy/house/0854RQ?breadcrumb=list"
+      "source": "591 售屋網",
+      "posted_at": "2026-12-24 22:20",
+      "url": "https://sale.591.com.tw/home/house/detail/2/20951104.html"
     },
     {
       "id": "591-21453726",
@@ -170,10 +189,31 @@
       "mrt_station": "松江南京",
       "mrt_line": "G",
       "mrt_distance_m": null,
-      "images": [],
+      "images": [
+        "https://img1.591.com.tw/house/2026/01/10/176803427831367404.jpg!400x300.jpg"
+      ],
       "source": "591 售屋網",
-      "posted_at": "2026-12-22 22:49",
+      "posted_at": "2026-12-24 22:20",
       "url": "https://sale.591.com.tw/home/house/detail/2/21453726.html?itm_source=sale&amp;itm_medium=list&amp;itm_campaign=filter_results"
+    },
+    {
+      "id": "591-21232618",
+      "title": "草山水美大廈-幽雅路🌻17.68坪",
+      "price_wan": 999,
+      "age_years": 17.0,
+      "area_ping": 0.0,
+      "layout": "",
+      "floor": "",
+      "district": "北投區",
+      "mrt_station": "北投",
+      "mrt_line": "R",
+      "mrt_distance_m": null,
+      "images": [
+        "https://img2.591.com.tw/house/2026/08/18/178704430351265606.jpeg!400x300.jpeg"
+      ],
+      "source": "591 售屋網",
+      "posted_at": "2026-12-24 22:20",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21232618.html?ai_title_id=10350642&amp;itm_source=sale&amp;itm_medium=list&amp;itm_campaign=filter_results"
     },
     {
       "id": "591-20969381",
@@ -188,10 +228,10 @@
       "mrt_line": "R",
       "mrt_distance_m": null,
       "images": [
-        "https://img2.591.com.tw/house/2026/04/11/177589983040074605.jpg!fit.1000x.water2.jpg"
+        "https://img1.591.com.tw/house/2026/04/11/177589983040074605.jpg!fit.1000x.water2.jpg"
       ],
       "source": "591 售屋網",
-      "posted_at": "2026-12-22 22:49",
+      "posted_at": "2026-12-24 22:20",
       "url": "https://sale.591.com.tw/home/house/detail/2/20969381.html?itm_source=sale&amp;itm_medium=list&amp;itm_campaign=filter_results"
     },
     {
@@ -207,10 +247,10 @@
       "mrt_line": "BR",
       "mrt_distance_m": null,
       "images": [
-        "https://img2.591.com.tw/house/2025/11/30/176449007112750702.jpg!400x300.jpg"
+        "https://img1.591.com.tw/house/2025/11/30/176449007112750702.jpg!400x300.jpg"
       ],
       "source": "591 售屋網",
-      "posted_at": "2026-12-22 22:49",
+      "posted_at": "2026-12-24 22:20",
       "url": "https://sale.591.com.tw/home/house/detail/2/21438851.html?itm_source=sale&amp;itm_medium=list&amp;itm_campaign=filter_results"
     },
     {
@@ -226,10 +266,10 @@
       "mrt_line": "R",
       "mrt_distance_m": null,
       "images": [
-        "https://img1.591.com.tw/house/2026/12/19/179765511673987607.jpg!400x300.jpg"
+        "https://img2.591.com.tw/house/2026/12/19/179765511673987607.jpg!400x300.jpg"
       ],
       "source": "591 售屋網",
-      "posted_at": "2026-12-22 22:49",
+      "posted_at": "2026-12-24 22:20",
       "url": "https://sale.591.com.tw/home/house/detail/2/21387033.html?itm_source=sale&amp;itm_medium=list&amp;itm_campaign=filter_results"
     },
     {
@@ -245,11 +285,49 @@
       "mrt_line": "R",
       "mrt_distance_m": null,
       "images": [
-        "https://img2.591.com.tw/house/2026/11/03/179370456912130707.jpg!400x300.jpg"
+        "https://img2.591.com.tw/house/2026/08/20/178720769671847909.jpg!400x300.jpg"
       ],
       "source": "591 售屋網",
-      "posted_at": "2026-12-22 22:49",
+      "posted_at": "2026-12-24 22:20",
       "url": "https://sale.591.com.tw/home/house/detail/2/21454886.html?itm_source=sale&amp;itm_medium=list&amp;itm_campaign=filter_results"
+    },
+    {
+      "id": "591-21413746",
+      "title": "11分鐘前更新 近一週69次曝光 大搶手👍東區忠孝復興捷運大露臺邊間高樓豪邸~公設未登空間大 大安區 3房2廳3衛 57",
+      "price_wan": 1112,
+      "age_years": null,
+      "area_ping": 0.0,
+      "layout": "",
+      "floor": "",
+      "district": "大安區",
+      "mrt_station": "忠孝復興",
+      "mrt_line": "BL",
+      "mrt_distance_m": null,
+      "images": [
+        "https://img2.591.com.tw/house/2026/12/11/179700048110698500.jpg!fit.1000x.water2.jpg"
+      ],
+      "source": "591 售屋網",
+      "posted_at": "2026-12-24 22:20",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21413746.html"
+    },
+    {
+      "id": "591-21289137",
+      "title": "16分鐘前更新 近一週389次曝光 大搶手👍奉天宮捷運南港花園面綠蔭電梯三房~車可抽 南港區 3房2廳1衛 38.86坪",
+      "price_wan": 788,
+      "age_years": null,
+      "area_ping": 0.0,
+      "layout": "",
+      "floor": "",
+      "district": "南港區",
+      "mrt_station": "南港",
+      "mrt_line": "BL",
+      "mrt_distance_m": null,
+      "images": [
+        "https://img1.591.com.tw/house/2026/11/19/179510336325901106.jpg!400x300.jpg"
+      ],
+      "source": "591 售屋網",
+      "posted_at": "2026-12-24 22:20",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21289137.html"
     }
   ]
 }
